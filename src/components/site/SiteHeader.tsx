@@ -22,7 +22,7 @@ export function SiteHeader() {
   const settings = useSettings();
   const [scrolled, setScrolled] = useState(false);
   const [mobileServices, setMobileServices] = useState(false);
-  const phone = settings.phone || "(555) 000-0000";
+  const phone = settings.phone || "+1 (404) 470-1551";
   const tel = `tel:${phone.replace(/[^\d+]/g, "")}`;
 
   useEffect(() => {
