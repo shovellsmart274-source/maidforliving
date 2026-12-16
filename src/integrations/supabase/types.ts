@@ -40,6 +40,7 @@ export type Database = {
           updated_at: string
           zip_code: string
         }
+        ComputedFields: never
         Insert: {
           addons?: string[]
           address: string
@@ -111,6 +112,7 @@ export type Database = {
           service: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -144,6 +146,7 @@ export type Database = {
           phone: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           address?: string
           created_at?: string
@@ -175,6 +178,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           category: string
@@ -208,6 +212,7 @@ export type Database = {
           status: string
           zip_code: string
         }
+        ComputedFields: never
         Insert: {
           bathrooms?: number
           bedrooms?: number
@@ -249,6 +254,7 @@ export type Database = {
           state: string
           zip_codes: string[]
         }
+        ComputedFields: never
         Insert: {
           city: string
           created_at?: string
@@ -281,6 +287,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           base_price?: number
           is_active?: boolean
@@ -309,6 +316,7 @@ export type Database = {
           updated_at: string
           value: string
         }
+        ComputedFields: never
         Insert: {
           key: string
           label: string
@@ -336,6 +344,7 @@ export type Database = {
           rating: number
           review: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           customer_name: string
@@ -365,6 +374,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
